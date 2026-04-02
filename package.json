@@ -1,0 +1,41 @@
+{
+  "name": "spacebeans-theme",
+  "displayName": "Space Beans",
+  "description": "A really dark color scheme based on coffee and fruit colors.",
+  "version": "0.1.0",
+  "publisher": "FinestBanana",
+  "icon": "assets/sblogo_128.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FinestBanana/spacebeans.vscode"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "light theme",
+    "spacebeans",
+    "brown",
+    "black",
+    "coffee"
+  ],
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Space Beans AHPPBC",
+        "uiTheme": "vs-dark",
+        "path": "./themes/spacebeans-ahppbc.json"
+      },
+      {
+        "label": "Space Beans RWM",
+        "uiTheme": "vs-dark",
+        "path": "./themes/spacebeans-rwm.json"
+      }
+    ]
+  }
+}
